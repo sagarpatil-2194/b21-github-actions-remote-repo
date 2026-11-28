@@ -1,6 +1,6 @@
 name: My workflow
-on: Push
-Jobs:
+on: push
+jobs:
   build:
     runs-on: ubuntu-latest
     steps:
