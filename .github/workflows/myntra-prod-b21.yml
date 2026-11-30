@@ -1,0 +1,17 @@
+name: myntra-prod-b21
+
+on: workflow_dispatch
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clone the code on runner
+        run: |
+          git clone https://github.com/sagarpatil-2194/myntra-github-actions.git
+
+      - name: Verify the code
+        run: |
+          cd myntra-github-actions
+          ls -l
